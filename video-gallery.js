@@ -77,8 +77,13 @@
                 src: "https://youtu.be/yY_oIInBkuo?si=pHeITVGI9C_xXjZe",
                 poster: "images/video-thumbnails/charlotte3.png",
                 title: "Charlotte Video 3"
+        },
+        {
+                src: "https://youtu.be/iHM1iKVmlHo?si=fbxc442mQge98J51",
+                poster: "https://img.youtube.com/vi/iHM1iKVmlHo/maxresdefault.jpg",
+                title: "Charlotte Video 3"
         }
-        // Remove // and use your actual filenames:
+        // Remove // and use your actual filenames:  https://youtu.be/iHM1iKVmlHo?si=fbxc442mQge98J51
         // {
         //   src: "videos/talking-head-1.mp4",
         //   poster: "images/video-thumbnails/talking-head-1.jpg",
