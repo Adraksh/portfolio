@@ -81,9 +81,14 @@
         {
                 src: "https://youtu.be/iHM1iKVmlHo?si=fbxc442mQge98J51",
                 poster: "https://img.youtube.com/vi/iHM1iKVmlHo/maxresdefault.jpg",
-                title: "Charlotte Video 3"
-        }
-        // Remove // and use your actual filenames:  https://youtu.be/iHM1iKVmlHo?si=fbxc442mQge98J51
+                title: "Podcast Video 1"
+        },
+        {
+                src: "https://youtu.be/RNV8fekgB_k?si=4RdlsnJR1LLLf-rH",
+                poster: "https://img.youtube.com/vi/RNV8fekgB_k/hqdefault.jpg",
+                title: "Podcast Video 2"
+        },
+        // Remove // and use your actual filenames:  https://youtu.be/RNV8fekgB_k?si=y0n5Zh4vYk9uCe_u
         // {
         //   src: "videos/talking-head-1.mp4",
         //   poster: "images/video-thumbnails/talking-head-1.jpg",
