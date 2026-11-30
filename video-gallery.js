@@ -87,7 +87,7 @@
                 src: "https://youtu.be/RNV8fekgB_k?si=4RdlsnJR1LLLf-rH",
                 poster: "https://img.youtube.com/vi/RNV8fekgB_k/hqdefault.jpg",
                 title: "Podcast Video 2"
-        },
+        }
         // Remove // and use your actual filenames:  https://youtu.be/RNV8fekgB_k?si=y0n5Zh4vYk9uCe_u
         // {
         //   src: "videos/talking-head-1.mp4",
